@@ -1,0 +1,803 @@
+body
+    {
+        display: grid;
+        background-color: #61a3c4;
+        margin: 0%;
+        gap: 0%;
+    }
+
+main
+    {
+        display: grid;
+    
+    }
+
+.folha
+    {
+        width: 2%;
+        height: 8%;
+    }
+
+.ramos
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 13%;
+        
+        
+    }
+
+.ramo
+    {
+        width: 10%;
+        height: 10%;
+    }
+
+.titulos
+    {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+h2
+    {
+        font-family: "Libre Bodoni", serif;
+        font-style: normal;
+        font-size: 200%;
+        color: #248124;
+    }
+
+ul li b
+    {
+        color: #0C2B0C;
+        font-family: "Nunito", sans-serif;
+    }    
+p
+    {
+        color: #0C2B0C;
+        font-family: "Nunito", sans-serif;
+        font-size: 100%;
+    }
+
+img
+    {
+        height: 55vh;
+        width: 30vw;
+        border-radius: 5%;
+    }
+
+h3
+    {
+        font-size: 300%;
+    }
+
+h1
+    {
+        font-family: "Libre Bodoni", serif;
+        font-size: 400%;
+        background: linear-gradient(45deg, #248124, #1C634C, #0C2B0C, #248124);
+        background-size: 200% 150%;
+        animation: degrade 1.5s linear infinite;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+    }
+
+@keyframes degrade
+    {
+        0%{background-position-x: 0%;}
+
+        100%{background-position: 200%;}
+    }
+
+nav ul
+    {
+        display: flex;
+        list-style: none;
+        padding: 1%;
+        text-align: center;
+        justify-content: center;
+        background-color: #0C2B0C;
+    }
+
+nav ul li
+    {
+        margin: 0% 1vw;
+    }
+
+nav ul li a
+    {
+        text-decoration: none;
+        color: aliceblue;
+        padding: 0.5vh 0.5vw;
+        border-radius: 10px;
+        font-family: "Nunito", sans-serif;
+    }
+
+nav ul li a:hover
+    {
+        background-color: #1C634C;
+        text-decoration: underline;
+    }
+
+#principal
+    {
+        background-color: #61a3c4;
+        display: flex;
+        height: 60vh;
+        flex-wrap: wrap;
+        gap: 0.5%;
+        flex-direction: row;
+        justify-content:space-around;
+        align-items:center;
+        margin: 0%;
+    }
+
+.introducao
+    {
+        background-color: white;
+        padding: 0% 10%;
+        margin: 10% 0%;
+    }
+
+.item_principal
+    {
+        background-color: white;
+    }
+
+#green
+    {
+        background-color:  #79cfb4;
+        
+    }
+
+.alinhamento_green
+    {
+        display: flex;
+        height: 60vh;
+        flex-wrap: nowrap;
+        gap: 0.5%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+.item_green
+    {
+        font-size: 120%;
+        margin: 0% 2.5%;
+    }
+
+#logo
+    {
+        height: 55vh;
+        width: 30vw;
+        border-radius: 100%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-content:center;
+        display: flex;
+        margin: 0% 2.5%;
+    }
+
+#produtos
+    {
+        background-color: #D6AD8E;
+        margin: 0%;
+    }
+
+    .alinhamento_produtos
+    {
+        display: flex;
+        height: 60vh;
+        flex-wrap: nowrap;
+        gap: 0.5%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+    .item_produtos
+    {
+        font-size: 150%;
+        margin: 0% 2.5%;
+    }
+
+#contato
+    {
+        background-color: #2C9D79;
+    }
+
+#imagem_contato
+    {
+        width: 15vw;
+        height: 50vh;
+    }
+
+.alinhamento_contato
+    {
+        display: flex;
+        height: 60vh;
+        gap: 0.1%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+.folha_contato
+    {
+        width: 10%;
+        height: 10%;
+    }
+
+.item_contato
+    {
+        font-size: 150%;
+    }
+
+#numero_whatzapp
+    {
+        display: flex;
+        align-items:center;
+        flex-direction: column;
+        flex-wrap:nowrap;
+    }
+
+#depoimentos
+    {
+        background-color: #D6AD8E;
+    }
+
+.alinhamento_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+    }
+
+#ramo_depoimentos
+    {
+        width: 5%;
+        height: 10%;
+        margin-left: 45%;
+    }
+
+.item_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+        font-size: 150%;
+        margin: 0% 2.5%;
+    }
+
+#galeria
+    {
+        background-color: #2C9D79;
+    }
+
+#container
+    {
+        background-color: #75a898;
+        height: 120vh;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5%;
+        column-gap: 1%;
+    }
+
+.item_container
+    {
+        border:goldenrod 1px solid;
+    }
+
+#rodape
+    {
+        background-color: #D67E64;
+    }
+
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+@media screen and (max-width: 992px)
+    {
+        
+    h1
+    {
+        font-family: "Libre Bodoni", serif;
+        font-size: 300%;
+        background: linear-gradient(45deg, #248124, #1C634C, #0C2B0C, #248124);
+        background-size: 200% 150%;
+        animation: degrade 1.5s linear infinite;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+    }
+
+.ramos
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.5%;
+        
+        
+    }
+
+.ramo
+    {
+        width: 6%;
+        height: 6%;
+    }
+
+
+
+    #principal
+    {
+        background-color: #61a3c4;
+        display: flex;
+        height: 60vh;
+        flex-wrap: nowrap;
+        gap: 0.5%;
+        flex-direction: row;
+        justify-content:space-around;
+        align-items:center;
+        margin: 0%;
+    }
+
+    .introducao
+    {
+        background-color: white;
+        padding: 0% 4%;
+        margin: 10% 0%;
+    }
+
+.item_principal
+    {
+        background-color: white;
+    }
+
+#green
+    {
+        background-color:  #79cfb4;
+        
+    }
+
+.alinhamento_green
+    {
+        display: flex;
+        height: 60vh;
+        flex-wrap: nowrap;
+        gap: 0.5%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+.item_green
+    {
+        font-size: 100%;
+    }
+
+#logo
+    {
+        height: 55vh;
+        width: 30vw;
+        border-radius: 100%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-content:center;
+        display: flex;
+    }
+
+#produtos
+    {
+        background-color: #D6AD8E;
+        margin: 0%;
+    }
+
+    .alinhamento_produtos
+    {
+        display: flex;
+        height: 60vh;
+        flex-wrap: nowrap;
+        gap: 0%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+    .item_produtos
+    {
+        font-size: 100%;
+    }
+
+#contato
+    {
+        background-color: #2C9D79;
+    }
+
+.alinhamento_contato
+    {
+        display: flex;
+        height: 45vh;
+        gap: 0.1%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+.folha_contato
+    {
+        width: 8%;
+        height: 8%;
+    }
+
+    h3
+    {
+        font-size: 100%;
+    }
+
+    img
+    {
+        height: 40vh;
+        width: 20vw;
+        border-radius: 5%;
+        margin: 1%;
+    }
+
+    p
+    {
+        color: #0C2B0C;
+        font-family: "Nunito", sans-serif;
+        font-size: 100%;
+        margin: 1.5%;
+    }
+
+.item_contato
+    {
+        font-size: 100%;
+    }
+
+#numero_whatzapp
+    {
+        display: flex;
+        align-items:center;
+        flex-direction: column;
+        flex-wrap:nowrap;
+    }
+
+#depoimentos
+    {
+        background-color: #D6AD8E;
+    }
+
+.alinhamento_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+    }
+
+#ramo_depoimentos
+    {
+        width: 5%;
+        height: 8%;
+        margin-left: 45%;
+    }
+
+.item_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+        font-size: 100%;
+        margin: 3%;
+    }
+
+    #container
+    {
+        background-color: #75a898;
+        height: 100vh;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.1%;
+        column-gap: 5%;
+    }
+    }
+    
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+@media screen and (max-width: 400px)
+    {
+                
+    h1
+    {
+        font-family: "Libre Bodoni", serif;
+        font-size: 150%;
+        background: linear-gradient(45deg, #248124, #1C634C, #0C2B0C, #248124);
+        background-size: 200% 150%;
+        animation: degrade 1.5s linear infinite;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+    }
+
+    h2
+        {
+            font-size: 125%;
+        }
+
+.ramos
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.1%;
+        
+        
+    }
+
+.ramo
+    {
+        width: 7%;
+        height: 7%;
+    }
+
+    nav ul
+    {
+        display: flex;
+        list-style: none;
+        padding: 4%;
+        text-align: center;
+        justify-content: center;
+        background-color: #0C2B0C;
+        flex-wrap: wrap;
+    }
+
+nav ul li
+    {
+        margin: 0.5%;
+    }
+
+nav ul li a
+    {
+        text-decoration: none;
+        color: aliceblue;
+        padding: 0.5vh 2.5vw;
+        border-radius: 10px;
+        font-family: "Nunito", sans-serif;
+    }
+
+    #principal
+    {
+        background-color: #61a3c4;
+        display: flex;
+        height: 110vh;
+        flex-wrap: wrap;
+        gap: 1%;
+        column-gap: 0%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+        margin: 0%;
+    }
+
+
+    .folha
+    {
+        display: none;
+        width: 0%;
+        height: 0%;
+        padding: 0%;
+    }
+
+    .introducao
+    {
+        background-color: white;
+        padding: 0% 4%;
+        margin: 1% 0%;
+    }
+
+.item_principal
+    {
+        background-color: white;
+        margin: 0% 0%;
+        font-size: 100%;
+    }
+
+#green
+    {
+        background-color:  #79cfb4;
+        
+    }
+
+.alinhamento_green
+    {
+        display: flex;
+        height: 110vh;
+        flex-wrap: wrap;
+        gap: 0.1%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+.item_green
+    {
+        font-size: 100%;
+        margin: 5%;
+    }
+
+#logo
+    {
+        height: 30vh;
+        width: 30vw;
+        border-radius: 100%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-content:center;
+        display: flex;
+        margin: 0px;
+    }
+
+#produtos
+    {
+        background-color: #D6AD8E;
+    }
+
+    .alinhamento_produtos
+    {
+        display: flex;
+        height: 130vh;
+        padding: 1%;
+        flex-wrap: wrap;
+        gap: 0%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+    }
+
+    .item_produtos
+    {
+        font-size: 100%;
+    }
+
+#contato
+    {
+        background-color: #2C9D79;
+    }
+
+.alinhamento_contato
+    {
+        display: flex;
+        height: 135vh;
+        gap: 1%;
+        flex-direction: row;
+        justify-content:space-evenly;
+        align-items:center;
+        flex-wrap: wrap;
+    }
+
+#imagem_contato
+    {
+        width: 60vw;
+        height: 70vh;
+    }
+
+.folha_contato
+    {
+        display: none;
+        width: 8%;
+        height: 8%;
+    }
+
+    h3
+    {
+        font-size: 80%;
+    }
+
+    img
+    {
+        height: 50vh;
+        width: 80vw;
+        border-radius: 5%;
+        margin: 0%;
+    }
+
+    p
+    {
+        color: #0C2B0C;
+        font-family: "Nunito", sans-serif;
+        font-size: 80%;
+        margin: 1%;
+    }
+
+.item_contato
+    {
+        font-size: 100%;
+        margin: 0% 3%;
+    }
+
+#numero_whatzapp
+    {
+        display: flex;
+        align-items:center;
+        flex-direction: column;
+        flex-wrap:nowrap;
+    }
+
+#depoimentos
+    {
+        background-color: #D6AD8E;
+
+    }
+
+.alinhamento_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+        
+    }
+
+#ramo_depoimentos
+    {
+        width: 5%;
+        height: 5%;
+        display: flex;
+        margin: 0% 50%;
+        margin-bottom: 3%;
+        
+    }
+
+.item_depoimentos
+    {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        align-items:center;
+        font-size: 100%;
+        margin: 0% 3%;
+        height: 103vh;
+        flex-wrap: wrap;
+    }
+
+    #container
+    {
+        background-color: #75a898;
+        height: 350vh;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0%;
+        column-gap: 1%;
+    }
+
+    #rodape
+    {
+        background-color: #D67E64;
+    }
+    }
